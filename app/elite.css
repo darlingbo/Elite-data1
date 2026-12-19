@@ -113,6 +113,12 @@ html[data-theme="light"] .ed-link { color: #1d4ed8; }
 .ed-bar.telecel { background: var(--ed-telecel); color: #fff; }
 .ed-bar.airteltigo { background: var(--ed-at); color: #fff; }
 .ed-bar.mashup { background: var(--ed-mashup); color: #fff; }
+.ed-bar.voucher { background: var(--ed-blue); color: #fff; }
+.ed-bulk { min-height: 56px; border-radius: 14px; padding: 0 14px; display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ed-text); background: var(--ed-card); border: 1px solid var(--ed-line); }
+.ed-bulk:active { transform: scale(0.985); }
+.ed-bulk span { flex: 1; font-size: 14px; }
+.ed-bulk b { display: block; font-size: 15px; }
+.ed-bulk small { color: var(--ed-muted); font-size: 12px; }
 .ed-bar .name { font-family: var(--ed-display); font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: -0.02em; }
 .ed-bar .tag { font-size: 12px; font-weight: 700; opacity: 0.92; }
 .ed-bar .go { position: absolute; right: 12px; top: 12px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, 0.2); }

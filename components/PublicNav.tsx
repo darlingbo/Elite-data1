@@ -8,7 +8,7 @@ import Icon, { type IconName } from "@/components/ed/Icon";
 const navLinks = [
   { href: "/buy", label: "Buy data" },
   { href: "/prices", label: "Prices" },
-  { href: "/business", label: "Business" },
+  { href: "/bulk", label: "Bulk purchase" },
   { href: "/track", label: "Track order" },
   { href: "/vouchers", label: "Result checker" },
 ];
@@ -17,7 +17,7 @@ const drawerLinks: Array<{ href: string; label: string; icon: IconName }> = [
   { href: "/", label: "Home", icon: "home" },
   { href: "/buy", label: "Buy data", icon: "buy" },
   { href: "/prices", label: "Bundle prices", icon: "tag" },
-  { href: "/business", label: "Business top-up", icon: "store" },
+  { href: "/bulk", label: "Bulk purchase", icon: "store" },
   { href: "/track", label: "Track order", icon: "track" },
   { href: "/vouchers", label: "Result checker", icon: "voucher" },
 ];

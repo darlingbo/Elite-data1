@@ -92,7 +92,18 @@ export default async function Home() {
               <span className="tag">{n.tagline}</span>
             </Link>
           ))}
+          <Link href="/vouchers" className="ed-bar voucher">
+            <span className="go"><Icon name="arrow" /></span>
+            <span className="name">Vouchers</span>
+            <span className="tag">BECE and WASSCE result checkers</span>
+          </Link>
         </div>
+
+        <Link href="/bulk" className="ed-bulk">
+          <Icon name="store" />
+          <span><b>Bulk purchase</b><small>One bundle for 2 to 50 numbers, one payment</small></span>
+          <Icon name="arrow" />
+        </Link>
 
         <HomeRecents />
       </div>
