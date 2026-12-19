@@ -3,7 +3,7 @@ import { isStoreGatedPath } from "@/lib/store-closed";
 
 describe("isStoreGatedPath — which pages close when the store is closed", () => {
   it("closes the shopping pages", () => {
-    for (const path of ["/", "/buy", "/buy/preview/2", "/prices", "/vouchers", "/checkout", "/business"]) {
+    for (const path of ["/", "/buy", "/buy/preview/2", "/prices", "/vouchers", "/checkout", "/bulk", "/business"]) {
       expect(isStoreGatedPath(path), path).toBe(true);
     }
   });
